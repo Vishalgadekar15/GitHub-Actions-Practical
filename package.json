@@ -1,0 +1,9 @@
+{
+    "name": "github-actions-practical",
+    "version": "1.0.0",
+    "description": "GitHub Actions CI Practical",
+    "scripts": {
+        "test": "node --test",
+        "build": "node -e \"console.log('Build successful')\""
+    }
+}
